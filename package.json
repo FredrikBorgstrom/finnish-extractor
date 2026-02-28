@@ -1,0 +1,9 @@
+{
+  "name": "finnish-extractor",
+  "version": "1.0.0",
+  "description": "Finnish word list extractor for ABCx3 (KOTUS, CC BY 3.0)",
+  "scripts": {
+    "extract": "python3 extract-finnish.py"
+  },
+  "license": "CC-BY-3.0"
+}
